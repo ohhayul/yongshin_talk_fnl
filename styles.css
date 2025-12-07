@@ -1,0 +1,61 @@
+
+:root {
+  --bg: #0f0f14;
+  --card: #1c1c22;
+  --text: #e4e4e7;
+  --primary: #6d8dff;
+}
+
+.light {
+  --bg: #eef1ff;
+  --card: #ffffff;
+  --text: #222;
+  --primary: #4a6bff;
+}
+
+body {
+  background: radial-gradient(circle at top, #2a2a33, var(--bg));
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  margin: 0;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: var(--card);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  background: #2a2a33;
+  color: var(--text);
+  border-radius: 10px;
+  border: 1px solid #444;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.feedback-item {
+  background: #26262e;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 12px;
+  border-left: 4px solid var(--primary);
+}
